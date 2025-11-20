@@ -1,0 +1,26 @@
+group	label	showSelected1
+1	Cluster 3: 92/616 pixels shown, logFC -4.7 to 4.6, log10(p) 0.0 to 2.5	3
+1	Cluster 5: 181/2011 pixels shown, logFC -5.0 to 5.4, log10(p) 0.0 to 4.6	5
+1	Cluster 13: 1209/4326 pixels shown, logFC -5.3 to 5.4, log10(p) 0.0 to 4.1	13
+1	Cluster 90: 2238/37538 pixels shown, logFC -5.7 to 5.6, log10(p) 0.0 to 4.5	90
+1	Cluster 110: 290/1058 pixels shown, logFC -5.2 to 3.4, log10(p) 0.0 to 3.3	110
+1	Cluster 177: 56/931 pixels shown, logFC -4.9 to 3.4, log10(p) 0.0 to 3.3	177
+1	Cluster 290: 13/13 pixels shown, logFC -4.7 to 3.4, log10(p) 0.4 to 2.3	290
+1	Cluster 298: 105/235 pixels shown, logFC -4.9 to 2.2, log10(p) 0.0 to 2.9	298
+1	Cluster 315: 13/317 pixels shown, logFC -5.0 to 5.1, log10(p) 0.0 to 3.3	315
+1	Cluster 405: 22/22 pixels shown, logFC 0.4 to 4.3, log10(p) 0.1 to 1.8	405
+1	Cluster 428: 36/36 pixels shown, logFC -1.4 to 3.4, log10(p) 0.1 to 2.0	428
+1	Cluster 475: 1/10 pixels shown, logFC -4.4 to -0.4, log10(p) 0.1 to 2.0	475
+1	Cluster 480: 15/15 pixels shown, logFC 0.4 to 4.3, log10(p) 0.1 to 1.8	480
+1	Cluster 512: 35/35 pixels shown, logFC -3.9 to 0.4, log10(p) 0.1 to 1.3	512
+1	Cluster 624: 9/9 pixels shown, logFC -4.2 to -0.9, log10(p) 0.3 to 1.6	624
+1	Cluster 669: 49/49 pixels shown, logFC -0.1 to 4.3, log10(p) 0.0 to 1.8	669
+1	Cluster 837: 16/16 pixels shown, logFC -0.9 to 4.3, log10(p) 0.1 to 1.8	837
+1	Cluster 891: 62/62 pixels shown, logFC -4.7 to 2.5, log10(p) 0.1 to 2.3	891
+1	Cluster 977: 11/11 pixels shown, logFC 0.8 to 3.4, log10(p) 0.4 to 0.9	977
+1	Cluster 983: 14/14 pixels shown, logFC -4.2 to 1.3, log10(p) 0.4 to 1.6	983
+1	Cluster 1010: 8/8 pixels shown, logFC 0.4 to 4.3, log10(p) 0.1 to 1.8	1010
+1	Cluster 1080: 13/13 pixels shown, logFC 0.4 to 4.3, log10(p) 0.1 to 1.8	1080
+1	Cluster 1123: 16/16 pixels shown, logFC -4.2 to 1.3, log10(p) 0.1 to 1.6	1123
+1	Cluster 1138: 7/7 pixels shown, logFC 2.5 to 3.9, log10(p) 0.5 to 1.4	1138
+1	Cluster 1142: 2/2 pixels shown, logFC 3.9 to 4.6, log10(p) 1.4 to 2.3	1142
